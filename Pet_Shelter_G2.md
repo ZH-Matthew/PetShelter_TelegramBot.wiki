@@ -8,7 +8,8 @@
 
 Основная архитектура проекта:
 
-![Архитектура проекта](https://i.postimg.cc/6Qm7nfPv/1.jpg)
+![image](https://github.com/ZH-Matthew/PetShelter_IND_8.0_G2/assets/126806446/de321708-2e97-48de-9acb-047fc5c3667f)
+
 
 ## Описание архитектуры:
 
